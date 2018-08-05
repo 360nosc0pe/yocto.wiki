@@ -1,1 +1,1 @@
-Welcome to the yocto wiki!
+[Quick Start](https://github.com/360nosc0pe/yocto/wiki/Quick-Start)
